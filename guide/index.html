@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>포에스짐 상무본점 · 2027 정찰제 안내</title>
+<meta property="og:title" content="포에스짐 상무본점 · 2027 정찰제 안내">
+<meta property="og:description" content="24시간 연중무휴 · 가입비 0원 · 2027년에도 똑같은 정찰제 · 8층 실내 주차 4시간 무료">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0F3D33">
+<style>
+  :root {
+    --bg: #F8F7F3;
+    --surface: #FFFFFF;
+    --surface-soft: #F1EFE8;
+    --primary: #0F3D33;
+    --primary-hover: #0B2E27;
+    --primary-soft: #E6EFEA;
+    --on-primary: #FFFFFF;
+    --accent-soft: #F5EFE2;
+    --text: #161B19;
+    --text-muted: #515B56;
+    --border: #E2DFD6;
+    --radius-md: 14px;
+    --radius-lg: 18px;
+    --shadow-sm: 0 1px 2px rgba(15, 61, 51, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 61, 51, 0.08);
+    --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button, a {
+    font-family: inherit;
+    font-size: 16px;
+    color: inherit;
+  }
+
+  .app-shell {
+    max-width: 720px;
+    margin: 0 auto;
+    min-height: 100vh;
+    padding-bottom: calc(92px + env(safe-area-inset-bottom));
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(248, 247, 243, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .brand-title {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+    line-height: 1.2;
+  }
+
+  .brand-sub {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .phone-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--primary);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .hero-card {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--primary);
+    color: #FFFFFF;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 16px;
+    min-height: 220px;
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .hero-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 61, 51, 0.18) 0%, rgba(11, 40, 34, 0.90) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 22px 20px;
+  }
+
+  .hero-title {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+  }
+
+  .hero-desc {
+    margin: 8px 0 14px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.92);
+    line-height: 1.45;
+  }
+
+  .hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .hero-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(6px);
+    font-size: 13px;
+    font-weight: 600;
+    color: #FFFFFF;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 16px;
+  }
+
+  .card-title {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  .card-desc {
+    margin: 0 0 14px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  .plan-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .plan-btn {
+    min-height: 88px;
+    padding: 14px 12px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .plan-btn.selected {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+  }
+
+  .plan-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 6px;
+  }
+
+  .plan-label {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--text);
+  }
+
+  .plan-badge {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--accent-soft);
+    padding: 2px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .plan-btn.selected .plan-badge {
+    background: var(--primary);
+    color: #FFFFFF;
+  }
+
+  .plan-price {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .plan-avg {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .option-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .option-row {
+    width: 100%;
+    min-height: 58px;
+    padding: 12px 14px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .option-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+  }
+
+  .option-name {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .option-sub {
+    display: block;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .check-box {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    border: 2px solid var(--border);
+    background: var(--surface);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: transparent;
+    flex-shrink: 0;
+  }
+
+  .option-row.selected .check-box {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #FFFFFF;
+  }
+
+  .summary-box {
+    background: var(--primary);
+    color: #FFFFFF;
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 16px;
+  }
+
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 0;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.88);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .summary-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 10px 0;
+  }
+
+  .summary-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .summary-total-label {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .summary-total-value {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .summary-note {
+    margin-top: 6px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.78);
+    text-align: right;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .btn {
+    min-height: 48px;
+    padding: 0 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    font-size: 16px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    flex: 1;
+    white-space: nowrap;
+  }
+
+  .btn-on-dark {
+    background: #FFFFFF;
+    color: var(--primary);
+  }
+
+  .btn-on-dark-ghost {
+    background: rgba(255, 255, 255, 0.14);
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.28);
+  }
+
+  .fact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .fact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+    background: var(--surface-soft);
+    border-radius: var(--radius-md);
+  }
+
+  .fact-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .fact-val {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin-top: 1px;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .faq-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+  }
+
+  .faq-q {
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 16px;
+    background: transparent;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .faq-a {
+    display: none;
+    padding: 0 16px 16px;
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .faq-item.open .faq-a {
+    display: block;
+  }
+
+  .footer-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid var(--border);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .footer-cta-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+  }
+
+  .btn-primary {
+    background: var(--primary);
+    color: #FFFFFF;
+  }
+
+  .btn-secondary {
+    background: var(--surface-soft);
+    color: var(--primary);
+    border-color: var(--border);
+  }
+</style>
+</head>
+<body>
+
+<div class="app-shell">
+  <header class="topbar">
+    <div>
+      <div class="brand-title">포에스짐 상무본점</div>
+      <div class="brand-sub">2027 정찰제 · 24시간 운영</div>
+    </div>
+    <a class="phone-pill" href="tel:062-371-5959">전화하기</a>
+  </header>
+
+  <main>
+    <div class="hero-card">
+      <img src="gym-front.jpg" alt="포에스짐 상무본점 내부 전경">
+      <div class="hero-scrim"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">누구에게나 똑같은 정찰제</h1>
+        <p class="hero-desc">2027년에도 요금 변경 없이, 가입비와 신년 할인 경쟁 없이 투명하게 안내해 드립니다.</p>
+        <div class="hero-chips">
+          <span class="hero-chip">24시간 연중무휴</span>
+          <span class="hero-chip">가입비 0원</span>
+          <span class="hero-chip">네이버 평점 4.94</span>
+          <span class="hero-chip">주차 4시간 무료</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">1. 등록 기간 선택</h2>
+      <p class="card-desc">원하시는 개월 수를 누르면 총액과 월 환산 금액이 바로 계산됩니다.</p>
+      <div class="plan-grid" id="plan-grid"></div>
+
+      <h2 class="card-title" style="margin-top: 8px;">2. 이용 옵션 (선택 사항)</h2>
+      <p class="card-desc">신청하실 때만 등록 기간에 맞춰 월 5,000원씩 더해집니다.</p>
+      <div class="option-list">
+        <button type="button" class="option-row" id="opt-clothes" aria-pressed="false">
+          <div>
+            <span class="option-name">운동복 대여</span>
+            <span class="option-sub">월 5,000원 · 등록 기간만큼 합산</span>
+          </div>
+          <span class="check-box" aria-hidden="true">✓</span>
+        </button>
+        <button type="button" class="option-row" id="opt-locker" aria-pressed="false">
+          <div>
+            <span class="option-name">개인 락카</span>
+            <span class="option-sub">월 5,000원 · 등록 기간만큼 합산</span>
+          </div>
+          <span class="check-box" aria-hidden="true">✓</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="summary-box" aria-live="polite">
+      <div class="summary-row">
+        <span id="sum-plan-label">헬스 3개월</span>
+        <span id="sum-plan-price">150,000원</span>
+      </div>
+      <div class="summary-row" id="sum-clothes-row" style="display: none;">
+        <span id="sum-clothes-label">운동복 (3개월)</span>
+        <span id="sum-clothes-price">15,000원</span>
+      </div>
+      <div class="summary-row" id="sum-locker-row" style="display: none;">
+        <span id="sum-locker-label">개인 락카 (3개월)</span>
+        <span id="sum-locker-price">15,000원</span>
+      </div>
+      <div class="summary-row">
+        <span>가입비</span>
+        <span>0원</span>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-total-row">
+        <span class="summary-total-label">예상 합계</span>
+        <span class="summary-total-value" id="sum-total">150,000원</span>
+      </div>
+      <div class="summary-note" id="sum-monthly">월 평균 약 50,000원</div>
+
+      <div class="btn-row">
+        <a class="btn btn-on-dark" href="tel:062-371-5959">062-371-5959 전화하기</a>
+        <a class="btn btn-on-dark-ghost" href="https://map.naver.com/p/entry/place/1626250243" target="_blank" rel="noopener">네이버 지도</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">센터 안내</h2>
+      <p class="card-desc">편하신 시간에 오셔서 센터를 먼저 둘러보셔도 괜찮습니다.</p>
+      <div class="fact-grid">
+        <div class="fact-item">
+          <div>
+            <div class="fact-label">위치</div>
+            <div class="fact-val">광주광역시 서구 상무중앙로78번길 5-6, 8층</div>
+          </div>
+        </div>
+        <div class="fact-item">
+          <div>
+            <div class="fact-label">운영 시간</div>
+            <div class="fact-val">24시간 운영 (연중무휴)</div>
+          </div>
+        </div>
+        <div class="fact-item">
+          <div>
+            <div class="fact-label">시설 규모</div>
+            <div class="fact-val">약 200평 · 기구 40여 대</div>
+          </div>
+        </div>
+        <div class="fact-item">
+          <div>
+            <div class="fact-label">주차 안내</div>
+            <div class="fact-val">8층 실내 200대 · 일 1회 4시간 무료</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">자주 묻는 질문</h2>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </main>
+</div>
+
+<div class="footer-cta">
+  <div class="footer-cta-inner">
+    <a class="btn btn-secondary" href="https://map.naver.com/p/entry/place/1626250243" target="_blank" rel="noopener" style="flex: 0.9;">오시는 길</a>
+    <a class="btn btn-primary" href="tel:062-371-5959" style="flex: 1.4;">전화 상담 · 062-371-5959</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  const PLANS = [
+    { months: 1, label: "1개월", price: 80000, badge: "정찰가" },
+    { months: 3, label: "3개월", price: 150000, badge: "기본" },
+    { months: 6, label: "6개월", price: 250000, badge: "인기" },
+    { months: 12, label: "12개월", price: 390000, badge: "최저 월가" }
+  ];
+
+  const FAQS = [
+    { q: "신년 할인이나 추가 이벤트가 있나요?", a: "포에스짐은 신년 할인 같은 가격 경쟁을 하지 않습니다. 2027년에도 요금 변경 없이 누구에게나 똑같은 정찰제로 운영합니다." },
+    { q: "가입비가 따로 있나요?", a: "가입비는 없습니다. 1개월 80,000원 / 3개월 150,000원 / 6개월 250,000원 / 12개월 390,000원 그대로 안내됩니다." },
+    { q: "운동복이랑 개인 락카 비용은 얼마인가요?", a: "필요하실 때만 신청하시면 되며, 운동복과 락카는 각각 월 5,000원씩 등록 기간에 맞춰 합산됩니다." },
+    { q: "주차는 편하게 할 수 있나요?", a: "네, 8층 실내 주차장(200대 규모)을 이용하실 수 있고 하루 1회 4시간 무료로 지원됩니다." }
+  ];
+
+  let months = 3, clothes = false, locker = false;
+  const won = n => n.toLocaleString("ko-KR") + "원";
+
+  function render() {
+    const grid = document.getElementById("plan-grid");
+    grid.innerHTML = PLANS.map(p => `
+      <button type="button" class="plan-btn${p.months === months ? " selected" : ""}" data-m="${p.months}">
+        <div class="plan-top">
+          <span class="plan-label">${p.label}</span>
+          <span class="plan-badge">${p.badge}</span>
+        </div>
+        <div>
+          <div class="plan-price">${won(p.price)}</div>
+          <div class="plan-avg">월 약 ${won(Math.round(p.price / p.months))}</div>
+        </div>
+      </button>
+    `).join("");
+    grid.querySelectorAll("[data-m]").forEach(btn => {
+      btn.onclick = () => { months = Number(btn.dataset.m); render(); };
+    });
+
+    const plan = PLANS.find(p => p.months === months);
+    const cCost = clothes ? months * 5000 : 0;
+    const lCost = locker ? months * 5000 : 0;
+    const total = plan.price + cCost + lCost;
+
+    document.getElementById("sum-plan-label").textContent = "헬스 " + plan.label;
+    document.getElementById("sum-plan-price").textContent = won(plan.price);
+    document.getElementById("sum-clothes-row").style.display = clothes ? "flex" : "none";
+    document.getElementById("sum-clothes-label").textContent = "운동복 (" + months + "개월)";
+    document.getElementById("sum-clothes-price").textContent = won(cCost);
+    document.getElementById("sum-locker-row").style.display = locker ? "flex" : "none";
+    document.getElementById("sum-locker-label").textContent = "개인 락카 (" + months + "개월)";
+    document.getElementById("sum-locker-price").textContent = won(lCost);
+    document.getElementById("sum-total").textContent = won(total);
+    document.getElementById("sum-monthly").textContent = "월 평균 약 " + won(Math.round(total / months));
+
+    document.getElementById("opt-clothes").classList.toggle("selected", clothes);
+    document.getElementById("opt-locker").classList.toggle("selected", locker);
+  }
+
+  document.getElementById("opt-clothes").onclick = () => { clothes = !clothes; render(); };
+  document.getElementById("opt-locker").onclick = () => { locker = !locker; render(); };
+
+  const faqEl = document.getElementById("faq-list");
+  faqEl.innerHTML = FAQS.map((f, i) => `
+    <div class="faq-item${i === 0 ? " open" : ""}">
+      <button type="button" class="faq-q"><span>${f.q}</span><span>▾</span></button>
+      <div class="faq-a">${f.a}</div>
+    </div>
+  `).join("");
+  faqEl.querySelectorAll(".faq-q").forEach(btn => {
+    btn.onclick = () => btn.closest(".faq-item").classList.toggle("open");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
